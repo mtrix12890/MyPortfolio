@@ -1,4 +1,3 @@
-
 @font-face {
     font-family: "arial";
     src: url("../fonts/en/arial.ttf");
@@ -15,10 +14,10 @@
 }
 
 @font-face {
-    font-family: "gandom-fa";
-    src: url("../fonts/fa/Gandom.woff2");
-    src: url("../fonts/fa/Gandom.woff");
-    src: url("../fonts/fa/Gandom.ttf");
+    font-family: "firacode";
+    src: url("../fonts/en/firacode.woff2");
+    src: url("../fonts/en/firacode.woff");
+    src: url("../fonts/en/firacode.ttf");
 }
 
 @font-face {
@@ -51,7 +50,6 @@
     src: url("../fonts/fa/Lalezar.ttf");
 }
 
-
 html {
     font-size: 100%;
 }
@@ -69,15 +67,24 @@ html {
     outline: none;
 }
 
-:not(i) {
-    font-family: "calibri";
-}
-
 body {
-    background-color: var(--body);
-
+    background-color: #282c33;
+    color: #fff;
 }
 
-.continer {
-    background-color: var(--bg-card);
+body,
+input,
+select,
+button,
+textarea {
+    font-family: "firacode", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
 }
