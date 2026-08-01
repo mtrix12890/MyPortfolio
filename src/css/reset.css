@@ -1,0 +1,83 @@
+
+@font-face {
+    font-family: "arial";
+    src: url("../fonts/en/arial.ttf");
+}
+
+@font-face {
+    font-family: "calibri";
+    src: url("../fonts/en/CALIBRI.ttf");
+}
+
+@font-face {
+    font-family: "nimbus";
+    src: url("../fonts/en/Nimbus.ttf");
+}
+
+@font-face {
+    font-family: "gandom-fa";
+    src: url("../fonts/fa/Gandom.woff2");
+    src: url("../fonts/fa/Gandom.woff");
+    src: url("../fonts/fa/Gandom.ttf");
+}
+
+@font-face {
+    font-family: "gandom";
+    src: url("../fonts/fa/Gandom.woff2");
+    src: url("../fonts/fa/Gandom.woff");
+    src: url("../fonts/fa/Gandom.ttf");
+}
+
+@font-face {
+    font-family: "iranianSans";
+    src: url("../fonts/fa/IranianSans.ttf");
+}
+
+@font-face {
+    font-family: "byekan";
+    src: url("../fonts/fa/BYekan.ttf");
+}
+
+@font-face {
+    font-family: "shabnam-fa";
+    src: url("../fonts/fa/Shabnam.woff2");
+    src: url("../fonts/fa/Shabnam.woff");
+    src: url("../fonts/fa/Shabnam.ttf");
+
+}
+
+@font-face {
+    font-family: "lalezar";
+    src: url("../fonts/fa/Lalezar.ttf");
+}
+
+
+html {
+    font-size: 100%;
+}
+
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    border-spacing: 0;
+    box-sizing: border-box;
+    text-decoration: none !important;
+    list-style: none;
+    border: none;
+    outline: none;
+}
+
+:not(i) {
+    font-family: "calibri";
+}
+
+body {
+    background-color: var(--body);
+
+}
+
+.continer {
+    background-color: var(--bg-card);
+}

@@ -1,0 +1,17 @@
+:root {
+    --body: #f5f6fa;
+    --header: #192a56;
+    --footer: #192a56;
+    --navbar: #575fcf;
+    --sidebar: #ffffff;
+    --content: #ffffff;
+    --main: #575fcf;
+    --box: #ffffff;
+    --card: #f5f6fa;
+    --text: #1e272e;
+    --text2: #ffffff;
+    --hover: #8c7ae6;
+    --btn: #ffa801;
+    --btn-dis: #718093;
+    --shadow: rgba(0, 0, 0, 0.15);
+}
