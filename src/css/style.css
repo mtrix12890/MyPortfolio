@@ -22,6 +22,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    /* position: fixed; */
 }
 
 .main-header .logo-wraper {
@@ -29,6 +30,10 @@
     gap: .5rem;
     align-items: center;
     font-size: 1.2rem;
+}
+
+.main-header .logo-wraper .icon {
+    font-size: 1.5rem;
 }
 
 /* navigation */
@@ -54,4 +59,78 @@
 
 .nav-list .nav-link.active {
     color: #fff;
+}
+
+/*  =====================>    Banner    <=====================   */
+
+.mtrix-banner-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 10%;
+    gap: 6rem;
+    /* background-color: red; */
+    height: 70vh;
+}
+
+/* left */
+/* .mtrix-banner-container .left-section {} */
+
+.mtrix-banner-container .left-section .banner-title {
+    font-size: 2.4rem;
+}
+
+.mtrix-banner-container .left-section .banner-title .banner-title-hilite {
+    color: #c778dd;
+}
+
+.mtrix-banner-container .left-section .banner-text {
+    margin: 2rem 0;
+    color: #abb2bf;
+    font-size: 1.2rem;
+}
+
+.mtrix-banner-container .left-section .banner-link {
+    border: 1px solid #c778dd;
+    padding: .5rem .75rem;
+    background-color: #282c33;
+    font-size: 1rem;
+    color: #fff;
+    transition: all .2s;
+}
+
+.mtrix-banner-container .left-section .banner-link:hover {
+    background-color: rgba(199, 120, 221, 0.2);
+}
+
+/* right */
+.mtrix-banner-container .right-section {
+    position: relative;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+
+.mtrix-banner-container .right-section .banner-img {
+    width: 93%;
+}
+
+.mtrix-banner-container .right-section .right-section-text {
+    color: #c778dd;
+}
+
+.mtrix-banner-container .right-section .banner-occopution {
+    /* position: absolute; */
+    /* padding: 8px 25px; */
+    text-align: center;
+    align-items: center;
+}
+
+.mtrix-banner-container .right-section .banner-shape {
+    /* position: absolute;
+    top: 150px;
+    right: -100px; */
+    display: none;
 }
